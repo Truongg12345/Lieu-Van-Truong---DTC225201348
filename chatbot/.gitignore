@@ -1,0 +1,45 @@
+# Maven
+/target/
+
+# Build output
+/out/
+/build/
+
+# Java
+*.class
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Environment/local secrets
+.env
+.env.*
+!.env.example
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
+target/
